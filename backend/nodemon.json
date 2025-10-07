@@ -1,0 +1,5 @@
+{
+  "watch": ["src"],
+  "exec": "ts-node --files ./src/index.ts index.d.ts",
+  "ext": "ts,json,js"
+}
